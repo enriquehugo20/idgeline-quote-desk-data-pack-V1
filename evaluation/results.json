@@ -1,0 +1,14 @@
+{
+  "threshold": 0.8,
+  "extraction_accuracy": 0.6667,
+  "match_precision": 0.9167,
+  "match_recall": 0.6471,
+  "additional_metrics": {
+    "extraction_correct_fields": 38,
+    "extraction_total_fields": 57,
+    "true_positives": 11,
+    "predicted_matches": 12,
+    "expected_matches": 17,
+    "evaluated_lines": 19
+  }
+}

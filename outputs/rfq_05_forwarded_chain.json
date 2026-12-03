@@ -1,0 +1,49 @@
+{
+  "rfq_id": "rfq_05_forwarded_chain",
+  "customer_id": "C1009",
+  "lines": [
+    {
+      "line": 1,
+      "as_written": "3 HP TEFC motor, 1800 rpm, 3 phase - qty 2 (revised to 5HP)",
+      "description": "5 HP TEFC motor, 1800 rpm, 3 phase",
+      "quantity": 2,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "competitor_part_number": null,
+      "match_method": null,
+      "confidence": 0.0,
+      "needs_review": true,
+      "flags": [
+        "unit_unknown"
+      ]
+    },
+    {
+      "line": 2,
+      "as_written": "2\" flange gaskets 150# - qty 20 (bumped to 40)",
+      "description": "2\" flange gaskets 150#",
+      "quantity": 40,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "competitor_part_number": null,
+      "match_method": null,
+      "confidence": 0.0,
+      "needs_review": true,
+      "flags": [
+        "unit_unknown"
+      ]
+    },
+    {
+      "line": 3,
+      "as_written": "food grade grease cartridges - 3 cases",
+      "description": "food grade grease cartridges",
+      "quantity": 3,
+      "unit": "CASES",
+      "ridgeline_part_number": null,
+      "competitor_part_number": null,
+      "match_method": null,
+      "confidence": 0.0,
+      "needs_review": true,
+      "flags": []
+    }
+  ]
+}

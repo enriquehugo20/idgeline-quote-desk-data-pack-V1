@@ -1,0 +1,99 @@
+{
+  "rfq_id": "rfq_06_messy",
+  "customer_id": "C1008",
+  "lines": [
+    {
+      "line": 1,
+      "as_written": "bolts 3/8 x 1 1/2 gr5 - 300 (we usually get boxes)",
+      "description": "bolts 3/8 x 1 1/2 gr5",
+      "quantity": 300,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "competitor_part_number": null,
+      "match_method": null,
+      "confidence": 0.0,
+      "needs_review": true,
+      "flags": [
+        "unit_unknown"
+      ]
+    },
+    {
+      "line": 2,
+      "as_written": "nitrile gloves L - a few boxes",
+      "description": "nitrile gloves L",
+      "quantity": null,
+      "unit": "BOXES",
+      "ridgeline_part_number": null,
+      "competitor_part_number": null,
+      "match_method": null,
+      "confidence": 0.0,
+      "needs_review": true,
+      "flags": [
+        "ambiguous_quantity",
+        "quantity_unknown"
+      ]
+    },
+    {
+      "line": 3,
+      "as_written": "NF-778812 x 4 (whatever you have thats equivalent)",
+      "description": "NF-778812 equivalent",
+      "quantity": 4,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "competitor_part_number": "NF-778812",
+      "match_method": null,
+      "confidence": 0.0,
+      "needs_review": true,
+      "flags": [
+        "unit_unknown"
+      ]
+    },
+    {
+      "line": 4,
+      "as_written": "6205 bearings sealed qty 24",
+      "description": "6205 bearings sealed",
+      "quantity": 24,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "competitor_part_number": null,
+      "match_method": null,
+      "confidence": 0.0,
+      "needs_review": true,
+      "flags": [
+        "unit_unknown"
+      ]
+    },
+    {
+      "line": 5,
+      "as_written": "forklift tires 18x7-8 x4",
+      "description": "forklift tires 18x7-8",
+      "quantity": 4,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "competitor_part_number": null,
+      "match_method": null,
+      "confidence": 0.0,
+      "needs_review": true,
+      "flags": [
+        "unit_unknown"
+      ]
+    },
+    {
+      "line": 6,
+      "as_written": "o-rings 214 buna",
+      "description": "o-rings 214 buna",
+      "quantity": null,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "competitor_part_number": null,
+      "match_method": null,
+      "confidence": 0.0,
+      "needs_review": true,
+      "flags": [
+        "missing_quantity",
+        "quantity_unknown",
+        "unit_unknown"
+      ]
+    }
+  ]
+}
